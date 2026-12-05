@@ -1,26 +1,14 @@
-WINGER PRO 2.0 — INSTALLABLE WEB APP
-
-Files:
-- index.html: app
-- manifest.webmanifest: install metadata
-- sw.js: offline app shell
-- icon-192.png and icon-512.png: home-screen icons
+WINGER PRO 3.0
+1. Extract this ZIP.
+2. Upload index.html, manifest.webmanifest, sw.js, icon-192.png and icon-512.png to the root of your GitHub repository.
+3. In GitHub: Settings > Pages > Deploy from a branch > main > /(root).
+4. Open the published site and create a passcode.
 
 IMPORTANT:
-An iPhone requires the app to be hosted at an HTTPS address before Safari can add it to the Home Screen. Opening index.html directly from Files is not enough for full PWA installation.
-
-Quick deployment:
-1. Create a private repository on GitHub and upload all five files (index.html, manifest.webmanifest, sw.js, icon-192.png, icon-512.png).
-2. In the repository, open Settings > Pages.
-3. Under Build and deployment, choose Deploy from a branch, select main and /(root), then Save.
-4. Wait for GitHub Pages to publish the HTTPS site.
-5. On iPhone, open the published HTTPS address in Safari.
-6. Tap Share > Add to Home Screen > Add.
-
-Security and limitations:
-- App data is encrypted locally using AES-GCM with a key derived from your password using PBKDF2.
-- Your password is not stored. If you forget it, the encrypted data cannot be recovered.
-- Data is not synced to another device. Export a backup from inside the app and store it securely.
-- Browser storage can be cleared by device/browser cleanup. Export backups regularly.
-- Reminder checks run while the app is open; background notifications are not guaranteed by this prototype.
-- Use HTTPS. Do not publish personal data in the repository; the repository contains only the app code.
+- This is a fresh version. Old 2.0 data does not automatically migrate.
+- Export backups regularly. If you forget your passcode, encrypted data cannot be recovered.
+- Data is stored in this browser on this device; there is no cloud sync.
+- Fixtures and calendar events are entered manually. Calendar export creates an .ics file for import into Google Calendar; it is not direct account sync.
+- Daily coach is rules-based, not connected AI. Video review stores notes only and does not analyse video.
+- Browser notifications/background reminders are not included in this build.
+- Training suggestions are general guidance, not medical advice. Tell a parent or coach about pain or unusual fatigue.
